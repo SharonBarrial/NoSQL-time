@@ -1,0 +1,1 @@
+{ 'ComentarioServicioID': 123, 'contenido': 'Este es un comentario sobre el servicio.','Comentario_Por_Servicio_Curso': [{'servicio_curso_ID': 456,'usuario_usuario_ID': 789,'titulo_curso': 'MongoDB Basics','duracion_curso': 10,'fechapublicacion': '2023-01-01','descripcion_curso': 'Un curso introductorio sobre MongoDB.'}]}
